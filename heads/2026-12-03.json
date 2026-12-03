@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-03",
+  "stamped_at": "2026-12-03T00:10:38Z",
+  "chain_head": "b630c76977c619c9c6469fc9a990760ce6784da76915d2ed677021d402a33761",
+  "snapshots": 9906,
+  "last_ts": "2026-12-02T23:41:06Z",
+  "series_sha256": "17bcb12b871f294cdd0dd93dc6e5ebdf196cc3a4e4320268eabe1357ccc68186",
+  "note": "Head of the Positive Search index history hash chain. Verify: ots verify <this file>.ots"
+}
